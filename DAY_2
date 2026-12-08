@@ -129,3 +129,25 @@ public class Main
 	     System.out.print("Not a leap year");
 	}
 }
+
+12.ELECTRICITY BILL CALCULATOR
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int a = sc.nextInt();
+	int charge = 0;
+	if(a <= 100 ){
+	    charge = a*10;
+	}
+	else if( a <= 200) 
+	     charge=(100*10)+((a-100)*15);
+	
+	else if( a <= 300)
+	     charge = (100*10)+ (100*15)+((a-200)*20);
+	else
+	     charge = 1000+2000+1500+((a-300)*25);
+	System.out.print(charge);
+	}     
+}
