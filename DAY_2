@@ -44,3 +44,88 @@ class Main{
         System.out.println(ch);
     }
 }
+
+6.CHECKING WHETHER THE GIVEN INPUT IS ZERO OR NOT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a==0)
+        System.out.print("Equal");
+        else
+        System.out.print("Not Equal");
+    }
+}
+
+7.GREATEST OF TWO NUMBERS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        int b = sc.nextInt();
+        if(a > b)
+        System.out.print(a+" is greater ");
+        else
+        System.out.print(b+" is greater ");
+    }
+}
+
+8.CHECKING WHETHER A NUMBER IS POSITIVE NEGATIVE OR ZERO
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a > 0)
+        System.out.print("Positive");
+        else if(a<0)
+        System.out.print("Negative");
+        else
+        System.out.print("Zero");
+    }
+}
+
+9.CHECK THE GIVEN NUMBER IS DIVISIBLE BY 3 OR NOT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        if(a % 3 == 0)
+        System.out.print("DIVISIBLE BY 3");
+        else
+        System.out.print("NOT DIVISIBLE BY 3 AND REMAINDER IS "+(a%3));
+    }
+}
+
+10.CHECK DIVISIBLE BY 5 AND 3 OR NOT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int a = sc.nextInt();
+	if(a%3==0 && a%5 !=0 )
+	     System.out.print("HiHello");
+	else if(a%5==0 )
+	     System.out.print("Hello");
+	else if(a%3==0 )
+	     System.out.print("Hi");
+	}
+}
+
+11.LEAP YEAR
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	int a = sc.nextInt();
+	if((a%4==0 && a%100 != 0) || (a%400 ==0) )
+	     System.out.print("Leap year");
+	else 
+	     System.out.print("Not a leap year");
+	}
+}
