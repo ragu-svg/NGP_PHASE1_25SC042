@@ -1,0 +1,46 @@
+1.BY USING ESCAPE SEQUENCE
+class Main{
+    public static void main(String[] args){
+        System.out.println("NGP \"CS\" batch ");
+    }
+}
+ 
+2.UNIT DIGIT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a=sc.nextInt();
+        System.out.println(a%10);
+    }
+}
+
+3.PRINT FLOAT VALUE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.println(a);
+    }
+}
+
+4.PRINT FLOAT VALUE(TWO VALUE AFTER DECIMAL VALUE)
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a=sc.nextFloat();
+        System.out.printf("%.2f",a);
+    }
+}
+
+5.PRINT CHARACTER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        char ch=sc.next().charAt(0);
+        System.out.println(ch);
+    }
+}
