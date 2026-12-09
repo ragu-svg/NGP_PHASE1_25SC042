@@ -134,7 +134,7 @@ public class Main
 	}
 }
 
-8.MULTIPLICATION TABLE WITHOUT USING STAR OPERATOR
+8.MULTIPLICATION TABLE WITHOUT USING MULTIPLICATION OPERATOR
 import java.util.*;
 public class Main
 {
@@ -147,5 +147,37 @@ public class Main
 	        f+=m;
 	        System.out.println(i+" x "+m+" = "+f);
 	    }
+	}
+}
+
+9.NUMBER OF DIGITS IN AN INTEGER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int f = 0;
+	    while (n!=0){
+	        n/=10;
+	        f+=1;
+	    }
+	    System.out.print(f+" digits");
+	}
+}
+
+10.SUM OF DIGITS IN A DIGIT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int s=0;
+	    while (n!=0){
+	        s=s+(n%10);
+	        n/=10;
+	    }
+	    System.out.print("Sum of digits : "+s);
 	}
 }
