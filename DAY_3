@@ -1,1 +1,106 @@
+1.RAILWAY TIME CHECKER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int h = sc.nextInt();
+	    int m = sc.nextInt();
+	    int s = sc.nextInt();
+	    if((h>=0 && h<= 24)&&(m>=0 && m<=59)&&(s>=0 && s<=59))
+		System.out.println("VALID");
+		else
+		System.out.print("INVALID");
+	}
+}
+
+2.SWITCH CASE STATEMENT
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int h = sc.nextInt();
+	    switch(h){
+	        case 1:
+	            System.out.print("CSE");
+	            break;
+	        case 2:
+	            System.out.print("EEE");
+	            break;
+	        case 3:
+	            System.out.print("CSBS");
+	            break;   
+	        case 4:
+	            System.out.print("CS");
+	            break;  
+	        case 5:
+	            System.out.print("AIML");
+	            break;   
+	        default:
+	            System.out.print("INVALID");
+	    }
+	}
+}
+
+3.BASIC CALCULATOR USING SWTCH CASE
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int m = sc.nextInt();
+	    char a = sc.next().charAt(0);
+	    switch(a){
+	        case '+':
+	            System.out.print(n+m);
+	            break;
+	        case '-':
+	            System.out.print(n-m);
+	            break;
+	        case '*':
+	            System.out.print(n*m);
+	            break;     
+	        case '/':
+	            System.out.print(n/m);
+	            break;  
+	        case '%':
+	            System.out.print(n%m);
+	            break;   
+	        default:
+	            System.out.print("INVALID");
+	    }
+	}
+}
+
+6.PRINT USING FOR LOOP
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int m = sc.nextInt();
+	    for (int i = n;i<=m;i++){
+	         System.out.print(i+" ");
+	    }
+	}
+}
+
+5.FINDING FACTORS USING FOR LOOP
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    
+	    for (int i = 1;i<=n;i++){
+	        if(n%i==0){
+	            System.out.print(i+" ");
+	        }
+	    }
+	}
+}
 
