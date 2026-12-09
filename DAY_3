@@ -105,3 +105,47 @@ public class Main
 	}
 }
 
+6.FACTORIAL OF A NUMBER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int fact = 1;
+	    for (int i = 1;i<=n;i++){
+	        fact*=i;
+	    }
+	    System.out.print(fact);
+	}
+}
+
+7.MULTIPLICATION TABLE
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int m = sc.nextInt();
+	    for (int i = 1;i<=n;i++){
+	        System.out.println(i+" x "+m+" = "+(i*m));
+	    }
+	}
+}
+
+8.MULTIPLICATION TABLE WITHOUT USING STAR OPERATOR
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int m = sc.nextInt();
+	    int f = 0;
+	    for (int i = 1;i<=n;i++){
+	        f+=m;
+	        System.out.println(i+" x "+m+" = "+f);
+	    }
+	}
+}
