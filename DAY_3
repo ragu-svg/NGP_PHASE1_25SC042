@@ -74,7 +74,7 @@ public class Main
 	}
 }
 
-6.PRINT USING FOR LOOP
+4.PRINT USING FOR LOOP
 import java.util.*;
 public class Main
 {
@@ -96,11 +96,12 @@ public class Main
 	    Scanner sc = new Scanner(System.in);
 	    int n = sc.nextInt();
 	    
-	    for (int i = 1;i<=n;i++){
+	    for (int i = 1;i<=n/2;i++){
 	        if(n%i==0){
 	            System.out.print(i+" ");
 	        }
 	    }
+        System.out.print(n);
 	}
 }
 
