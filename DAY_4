@@ -134,4 +134,76 @@ public class Main
 	}  
 }
 
+7.ARMSTRONG NUMBER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner(System.in);
+	    int n = sc.nextInt();
+	    int m = n,c=0;
+	    while(m!=0){
+	        m/=10;
+	        c++;
+	    }
+	    m=n;
+	    int s=0;
+	    while(m!=0){
+	        int x = m%10;
+	        s+=(int)Math.pow(x,c);
+	        m/=10;
+	    }
+	    if(n==s)
+		System.out.println("ARMSTRONG");
+		else
+		System.out.print("NOT ARMSTRONG");
+	}
+}
 
+7.PATTERN PRINTING
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		for(int row = 0 ; row <n;row++,System.out.println()){
+		    for(int col = 0 ; col <n-row-1;col++)
+		        System.out.print(" ");
+		    for(int col = 0 ; col<n;col++)
+		        System.out.print("*");
+		}
+	}
+}
+
+o/p:
+5
+    *****
+   *****
+  *****
+ *****
+*****
+
+8.PATTERN
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		for(int row = 0 ; row <n;row++,System.out.println()){
+		    for(int col = 0 ; col <row;col++)
+		        System.out.print(" ");
+		    for(int col = 0 ; col<n;col++)
+		        System.out.print("*");
+		}
+	}
+}
+
+o/p:
+5
+*****
+ *****
+  *****
+   *****
+    *****
