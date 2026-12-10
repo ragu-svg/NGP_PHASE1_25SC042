@@ -402,8 +402,98 @@ o/p:
 ***    ***
 **      **
 *        *
-*        *
 **      **
 ***    ***
 ****  ****
 **********
+
+16.PATTERN NUMBER 1
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		
+		for(int row = 0 ; row <n;row++,System.out.println()){
+		    for(int col = 0 ; col<n;col++)
+		        System.out.print(row+1);
+		}
+	}
+}
+
+o/p:
+5
+11111
+22222
+33333
+44444
+55555
+
+17.NUMBER PATTERN 2
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		
+		for(int row = 0 ; row <n;row++,System.out.println()){
+		    for(int col = 0 ; col<=row;col++)
+		        System.out.print(row+1);
+		}
+	}
+}
+
+o/p:
+5
+1
+22
+333
+4444
+55555
+
+18.NUMBER PATTERN 3
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		
+		for(int row = 0 ; row <n;row++,System.out.println()){
+		    for(int col = 0 ; col<n-row;col++)
+		        System.out.print(col+1);
+		}
+	}
+}
+
+o/p:
+5 
+12345
+1234
+123
+12
+1
+
+19.NUMBER PATTERN 4
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int x=1;
+		for(int row = 0 ; row <n;row++,System.out.println()){
+		    for(int col = 0 ; col<=row;col++)
+		        System.out.print(x+++" ");
+		}
+	}
+}
+
+o/p:
+1
+2 3
+4 5 6
+7 8 9 10
+11 12 13 14 15
