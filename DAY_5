@@ -253,7 +253,7 @@ public class Main
 	}
 }
 
-11.REVERSING ARRAY ELEMENTS
+11.REVERSE PRINTING ARRAY ELEMENTS
 import java.util.*;
 public class Main
 {
@@ -289,3 +289,55 @@ public class Main
 	     System.out.print(sum/c);
 	}
 }
+
+13.REVESING AN ARRAY
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	     int n = sc.nextInt();
+	     int arr[]=new int[n];
+	     for(int i = 0;i<n;i++){
+	         arr[i]=sc.nextInt();
+	     }
+	     int s=0,e=n-1;
+	     while(s<e){
+	         int temp=arr[s];
+	         arr[s]=arr[e];
+	         arr[e]=temp;
+	         s++;
+	         e--;
+	     }
+	     for(int i = 0;i<n;i++){
+	        System.out.print(arr[i]+ " ");
+	     }
+	}
+}
+
+14.LINEAR SEARCH IN ARRAY
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	     int n = sc.nextInt();
+	     int arr[]=new int[n];
+	     for(int i = 0;i<n;i++){
+	         arr[i]=sc.nextInt();
+	     }
+	     int s=sc.nextInt();
+	     int flag=0;
+	     for(int i = 0;i<n;i++){
+	        if(s==arr[i]){
+	            flag+=1;
+	            break;
+	        }
+	     }
+	     if(flag==1)
+	     System.out.print("ELEMENT FOUND");
+	     else
+	     System.out.print("NOT FOUND");
+	}
+}
+
