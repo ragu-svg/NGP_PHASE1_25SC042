@@ -184,3 +184,108 @@ public class Main
 	}
 }
 
+7.ODD OR EVEN IN AN ARRAY
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	     int n = sc.nextInt();
+	     int arr[]=new int[n];
+	     int o=0,e=0;
+	     for(int i = 0;i<n;i++){
+	         arr[i]=sc.nextInt();
+	         if(arr[i]%2==0)
+	         e++;
+	         else
+	         o++;
+	     }
+	     System.out.println(o);
+	     System.out.print(e);
+	}
+}
+
+8.SWAPPING TWO NUMBERS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	     int n = sc.nextInt();
+	     int m = sc.nextInt();
+	     int temp = n;
+	     n=m;
+	     m=temp;
+	     System.out.println(n);
+	     System.out.print(m);
+	}
+}
+
+9.SWAPPING WITHOUT TEMP
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	     int n = sc.nextInt();
+	     int m = sc.nextInt();
+	     n=n+m;
+	     m=n-m;
+	     n=n-m;
+	     System.out.println(n);
+	     System.out.print(m);
+	}
+}
+
+10.SWAPPING USING XOR WITHOUT USING ARITHMETIC OPERATOR
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	     int n = sc.nextInt();
+	     int m = sc.nextInt();
+	     n=n^m;
+	     m=n^m;
+	     n=n^m;
+	     System.out.println(n);
+	     System.out.print(m);
+	}
+}
+
+11.REVERSING ARRAY ELEMENTS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	     int n = sc.nextInt();
+	     int arr[]=new int[n];
+	     for(int i = 0;i<n;i++){
+	         arr[i]=sc.nextInt();
+	     }
+	    for(int i = n-1;i>=0;i--){
+	         System.out.print(arr[i]);
+	     }
+	}
+}
+
+12.ARRAY PROGRAM
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	     int n = sc.nextInt();
+	     int arr[]=new int[n];
+	     int sum=0,c=0;
+	     for(int i = 0;i<n;i++){
+	         arr[i]=sc.nextInt();
+	         if(arr[i]%2==0 && arr[i]%3==0){
+	         sum=sum+arr[i];
+	         c++;
+	         } 
+	     }
+	     System.out.print(sum/c);
+	}
+}
