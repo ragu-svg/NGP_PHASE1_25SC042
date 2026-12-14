@@ -191,3 +191,18 @@ public class Main
 		System.out.println(sb);
 	}
 }
+
+13.DELETING AT SPECIFIC POSITION
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System .in);
+	    String s1 = sc.nextLine();
+	    int a=sc.nextInt();
+	   
+	    StringBuilder sb = new StringBuilder(s1);
+	    sb.deleteCharAt(a);
+		System.out.println(sb);
+	}
+}
