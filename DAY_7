@@ -162,3 +162,32 @@ public class Main
 	    System.out.print("not palindrome");
 	}
 }
+
+11.STRING BUILDER APPENDING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System .in);
+	    String s1 = sc.nextLine();
+	    String s2 = sc.nextLine();
+	    StringBuilder sb = new StringBuilder(s1);
+	    sb.append(s2);
+		System.out.println(sb);
+	}
+}
+
+12.STRING BUILDER DELETING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System .in);
+	    String s1 = sc.nextLine();
+	    int a=sc.nextInt();
+	    int b=sc.nextInt();
+	    StringBuilder sb = new StringBuilder(s1);
+	    sb.delete(a,b);
+		System.out.println(sb);
+	}
+}
