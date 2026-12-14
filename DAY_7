@@ -9,3 +9,82 @@ public class Main
 		
 	}
 }
+
+2.LENGTH OF A STRING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    String s=sc.nextLine();
+	    int c=0;
+	    for(char ch : s.toCharArray())
+	    c++;
+		System.out.println(c);
+		
+	}
+}
+
+3.NO OF WORDS IN A SENTENCE
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    String s=sc.nextLine().trim();
+	    int c=0;
+	    for(char ch : s.toCharArray()){
+	        if(ch == ' ')
+	        c++;
+	    }
+		System.out.println(c+1);
+		
+	}
+}
+
+4.NO OF VOWELS
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    String s=sc.nextLine().trim();
+	    int c=0;
+	    s = s.toLowerCase();
+	    for(char ch : s.toCharArray()){
+	        if(ch == 'a' || ch=='e' || ch=='i' || ch=='o' || ch=='u')
+	        c++;
+	    }
+		System.out.println(c);
+		
+	}
+}
+5.CONVERTING UPPER TO LOWER
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    String s=sc.nextLine().trim();
+	    for(char ch : s.toCharArray()){
+	    ch=(char)(ch+32);
+		System.out.print(ch);
+	    }
+	}
+}
+6.TOGGLE A STRING
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    String s=sc.nextLine().trim();
+	    for(char ch : s.toCharArray()){
+	    if(ch>='A'&&ch<='Z')
+	    ch=(char)(ch+32);
+	    else if(ch>='a'&&ch<='z')
+	    ch=(char)(ch-32);
+		System.out.print(ch);
+	    }
+	}
+}
