@@ -50,3 +50,27 @@ public class Main
 	    System.out.print(m.display());
 	}
 }
+
+4.SIMPLE INTREST USING CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int p,r,t;
+    Main(int p,int r,int t){
+        this.p=p;
+        this.r=r;
+        this.t=t;
+    }
+    int SI(){
+       return (p*r*t)/100;// SI = (P × R × T) / 100
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int p=sc.nextInt();
+   	   int r=sc.nextInt();
+   	   int t=sc.nextInt();
+	    Main m = new Main(p,r,t);
+	    
+	    System.out.print(m.SI());
+	}
+}
