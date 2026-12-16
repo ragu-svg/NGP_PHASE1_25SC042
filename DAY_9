@@ -55,22 +55,64 @@ public class Main
 import java.util.*;
 public class Main
 {
-    int p,r,t;
-    Main(int p,int r,int t){
+    double p,r,t;
+    Main(double p,double r,double t){
         this.p=p;
         this.r=r;
         this.t=t;
     }
-    int SI(){
+    double SI(){
        return (p*r*t)/100;// SI = (P × R × T) / 100
     }
 	public static void main(String[] args) {
 	    Scanner sc=new Scanner(System.in);
-	    int p=sc.nextInt();
-   	   int r=sc.nextInt();
-   	   int t=sc.nextInt();
+	    double p=sc.nextInt();
+   	   double r=sc.nextInt();
+   	  double t=sc.nextInt();
 	    Main m = new Main(p,r,t);
 	    
 	    System.out.print(m.SI());
+	}
+}
+
+5.SQUARE OF A NUMBER
+import java.util.*;
+public class Main
+{
+    int l;
+    Main(int l){
+        this.l=l;
+    }
+    int display(){
+       return l*l;
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int l=sc.nextInt();
+   	   
+	    Main m = new Main(l);
+	    
+	    System.out.print(m.display());
+	}
+}
+
+6.CUBE OF A NUMBER
+import java.util.*;
+public class Main
+{
+    int l;
+    Main(int l){
+        this.l=l;
+    }
+    int display(){
+       return l*l*l;
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int l=sc.nextInt();
+   	   
+	    Main m = new Main(l);
+	    
+	    System.out.print(m.display());
 	}
 }
