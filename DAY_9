@@ -67,8 +67,8 @@ public class Main
 	public static void main(String[] args) {
 	    Scanner sc=new Scanner(System.in);
 	    double p=sc.nextInt();
-   	   double r=sc.nextInt();
-   	  double t=sc.nextInt();
+   	    double r=sc.nextInt();
+   	    double t=sc.nextInt();
 	    Main m = new Main(p,r,t);
 	    
 	    System.out.print(m.SI());
