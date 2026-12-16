@@ -28,3 +28,25 @@ public class Main
 	    Main m = new Main(rollno,name);
 	}
 }
+
+3.AREA OF RECTANGLE USING CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    int l,b;
+    Main(int l,int b){
+        this.l=l;
+        this.b=b;
+    }
+    int display(){
+       return l*b;
+    }
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int l=sc.nextInt();
+   	   int b=sc.nextInt();
+	    Main m = new Main(l,b);
+	    
+	    System.out.print(m.display());
+	}
+}
