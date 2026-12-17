@@ -18,7 +18,7 @@ public class Main
 	}
 }
 
-3.MULTILEVEL INHERITANCE
+2.MULTILEVEL INHERITANCE
 class grandfather{
     void grandfath(){
         System.out.println("thatha");
