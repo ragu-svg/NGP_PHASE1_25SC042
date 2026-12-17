@@ -109,3 +109,79 @@ public class Main
 		obj.da1();
 	}
 }
+
+5.FINAL CLASS
+final class father{
+    void fath(){
+        System.out.println("appa");
+    }
+}
+class daughter extends father{
+    void daught(){
+        System.out.println("ponnu");
+    }
+}
+class son extends father{
+    void so(){
+        System.out.println("son");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		son ob=new son();
+		ob.fath();
+		ob.so();
+		daughter obj=new daughter();
+		obj.fath();
+		obj.daught();
+	}
+}
+
+error: cannot inherit from final father
+class daughter extends father{
+                       ^
+Main.java:11: error: cannot inherit from final father
+class son extends father{
+
+6.FINAL VARIABLE
+public class Main
+{
+	public static void main(String[] args) {
+	final int a=0;
+	a=6;
+	}
+}
+
+Main.java:6: error: cannot assign a value to final variable a
+	a=6;
+
+7.FINAL METHOD
+class Parent {
+    public final void display() {
+        System.out.println("This is a final method.");
+    }
+}
+
+class Child extends Parent {
+
+    @Override
+    public void display() {
+        System.out.println("Trying to override.");
+    }
+
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Child obj = new Child();
+        obj.display(); 
+    }
+}
+
+Main.java:10: error: display() in Child cannot override display() in Parent
+    public void display() {
+                ^
+  overridden method is final
+1 error
+
