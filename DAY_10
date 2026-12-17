@@ -237,3 +237,27 @@ class Main
         System.out.println("Balance after withdraw "+obj.getBalance());
     }
 }
+
+9.SUPER KEYWORD
+class a{
+    int x=10;
+    a(){
+        System.out.println("A");
+    }
+}
+class b extends a{
+    int x=30;
+    
+    b(){
+        super();
+        System.out.println("B "+super.x);
+    }
+    
+    
+}
+public class Main
+{
+	public static void main(String[] args) {
+       b obj=new b();
+	}
+}
