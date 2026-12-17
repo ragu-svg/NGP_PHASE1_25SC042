@@ -239,10 +239,14 @@ class Main
 }
 
 9.SUPER KEYWORD
+
 class a{
     int x=10;
     a(){
         System.out.println("A");
+    }
+    void display(){
+        System.out.println("display a");
     }
 }
 class b extends a{
@@ -252,6 +256,10 @@ class b extends a{
         super();
         System.out.println("B "+super.x);
     }
+    void display(){
+        super.display();
+        System.out.println("display b");
+    }
     
     
 }
@@ -259,5 +267,7 @@ public class Main
 {
 	public static void main(String[] args) {
        b obj=new b();
+       obj.display();
 	}
 }
+
