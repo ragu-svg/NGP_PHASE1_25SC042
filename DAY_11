@@ -93,6 +93,7 @@ import java.util.*;
 class student{
     String name;
     int roll;
+    int total;
     student(String name,int roll){
         this.name=name;
         this.roll=roll;
@@ -101,19 +102,18 @@ class student{
     void dis(){
         System.out.println("Name: "+name);
         System.out.println("Roll no: "+roll);
-        System.out.print("Marks: ");
+        System.out.print("Marks: "+total);
     }
     void marks(int a,int b){
-        
-        System.out.println(a+b);
+        total=a+b;
     }
      void marks(int a,int b,int c){
-        
-        System.out.println(a+b+c);
+        total=a+b+c ; 
     }
      void marks(int a,int b,int c,int d){
         
-        System.out.println(a+b+c+d);
+        total=a+b+c+d;    
+         
     }
 }
 public class Main
@@ -132,14 +132,12 @@ public class Main
 	    if(n==2){
 	        int w=sc.nextInt();
 	        int x=sc.nextInt();
-	        s.dis();
 	        s.marks(w,x);
 	    }
 	    else if(n==3){
 	        int w=sc.nextInt();
 	        int x=sc.nextInt();
 	        int y=sc.nextInt();
-	        s.dis();
 	        s.marks(w,x,y);
 	    }
 	    else if(n==4){
@@ -147,9 +145,9 @@ public class Main
 	        int x=sc.nextInt();
 	        int y=sc.nextInt();
 	        int z=sc.nextInt();
-	        s.dis();
 	        s.marks(w,x,y,z);
 	    }
+	    s.dis();
 	}
 }
 
