@@ -2,7 +2,7 @@
 class father{
     void fath(){
         System.out.println("appa");
-    }
+    } 
 }
 class son extends father{
     void so(){
