@@ -229,3 +229,73 @@ public class Main
 	}
 }
 
+6.ABSTRACT CLASS
+import java.util.*;
+abstract class vehicle{
+    abstract void type();
+}
+class car extends vehicle{
+    void type(){
+        System.out.println("car");
+    }
+}
+class bike extends vehicle{
+    void type (){
+        System.out.println("bike");
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	     Scanner sc =new Scanner(System.in);
+	     car c=new car();
+	     c.type();
+	     bike b = new bike();
+	     b.type();
+	}
+}
+
+7./*An online shopping application supports different payment methods such as Google Pay and Credit Card.
+
+The application wants to implement a common interface called Payment to process different payment methods.
+
+Requirements:
+1. Create an interface Payment.
+2. Declare an abstract method pay(double amount).
+3. Create two classes GooglePay and CreditCard that implement the interface.
+4. Override the pay() method in both classes.
+5. Get the payment amount and payment choice from the user.
+6. Display the payment details.*/
+
+
+import java.util.*;
+interface payment{
+    abstract void pay(double amount);
+}
+class gpay implements payment{
+    public void pay(double amount){
+        System.out.println("enter pin "+amount);
+    }
+}
+class credit implements payment{
+    public void pay(double amount){
+        System.out.println("enter card details "+amount);
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+	     Scanner sc =new Scanner(System.in);
+	     double d=sc.nextDouble();
+	     int n=sc.nextInt();
+	     if(n==1){
+	     gpay c=new gpay();
+	     c.pay(d);
+	     }
+	     else{
+	     credit b = new credit();
+	     b.pay(d);
+	     }
+	}
+}
+
