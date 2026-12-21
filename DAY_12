@@ -179,6 +179,129 @@ public class Main
 	}
 }
 
+6.STACK
+/*1. push() 
+Adds an element to the top of the stack. 
+Stack<Integer> st = new Stack<>(); 
+st.push(10); 
+st.push(20); 
+st.push(30); 
+Output 
+[10, 20, 30] 
+2. pop() 
+Removes and returns the top element. 
+st.pop(); 
+Output 
+30 
+Stack becomes 
+[10, 20] 
+3. peek() 
+Returns the top element without removing it. 
+st.peek(); 
+Output 
+20 
+4. empty() 
+Checks whether the stack is empty. 
+st.empty(); 
+Output 
+false 
+5. search() 
+Returns the position of an element from the top (1-based). 
+st.search(10); 
+Output 
+2 
+6. add() 
+Adds an element to the end (inherited from Vector). 
+st.add(40); 
+Output 
+[10, 20, 40] 
+7. get() 
+Returns the element at the specified index. 
+st.get(1); 
+Output 
+20 
+8. set() 
+Updates an element. 
+st.set(1, 100); 
+Output 
+[10, 100, 40] 
+9. contains() 
+Checks whether an element exists. 
+st.contains(100); 
+Output 
+true 
+10. remove(int index) 
+Removes an element using its index. 
+st.remove(1); 
+Output 
+[10, 40] 
+11. remove(Object o) 
+Removes the specified element. 
+st.remove(Integer.valueOf(40)); 
+Output 
+[10] 
+12. clear() 
+Removes all elements. 
+st.clear(); 
+Output 
+[] 
+13. size() 
+Returns the number of elements. 
+st.size(); 
+Output 
+3 
+14. isEmpty() 
+Checks whether the stack is empty. 
+st.isEmpty(); 
+Output 
+true 
+15. firstElement() 
+Returns the bottom (first) element*/
+
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc = new Scanner (System.in);
+		Stack<Integer> st=new Stack();
+		int n=sc.nextInt();
+		for(int i=0;i<n;i++)
+		st.push(sc.nextInt());
+		System.out.println("Pushing:"+st);
+		st.pop();
+	    System.out.println("Popping:"+st);
+	    System.out.println("Returning top:"+st.peek());
+	    
+	    System.out.println("Searching:"+st.search(2));
+	    st.add(5);
+	    System.out.println("Adding:"+st);
+	    System.out.println("Getting element:"+st.get(0));
+	    st.set(0,100);
+	    System.out.println("Setting value:"+st);
+	    System.out.println("Contains a specific element:"+st.contains(100));
+	    st.remove(0);
+	    System.out.println("Remove using index:"+st);
+	    st.remove(Integer.valueOf(2));
+	    System.out.println("Remove using element:"+st);
+	    System.out.println("Size:"+st.size());
+	    System.out.println("First element:"+st.firstElement());
+	    st.clear();
+	    System.out.println("Clearing:"+st);
+	    System.out.println("Is empty:"+st.isEmpty());
+	    
+	}
+}
+
+
+
+
+
+
+
+
+
+
 
 
 
