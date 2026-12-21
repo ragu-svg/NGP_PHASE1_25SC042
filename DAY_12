@@ -53,61 +53,6 @@ public class Main
 		for(int i=0;i<n;i++){
 		    a.add(sc.nextInt());
 		}
-		System.out.println(a);
-		a.add(2,3);
-		System.out.print(a);
-	}
-}
-
-5.ARRAY LIST 5
-import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-	    Scanner sc =new Scanner(System.in);
-		ArrayList<Integer> a=new ArrayList<Integer>();
-		int n=sc.nextInt();
-		for(int i=0;i<n;i++){
-		    a.add(sc.nextInt());
-		}
-		System.out.println(a);
-		System.out.print(a.get(1));
-	}
-}
-
-6.ARRAY LIST 6
-import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-	    Scanner sc =new Scanner(System.in);
-		ArrayList<Integer> a=new ArrayList<Integer>();
-		int n=sc.nextInt();
-		for(int i=0;i<n;i++){
-		    a.add(sc.nextInt());
-		}
-		System.out.println(a);	
-		a.add(1,50);
-		System.out.println(a);
-		a.set(1,100);
-		System.out.println(a);
-		a.remove(1);
-		System.out.println(a);
-		System.out.print(a.get(1));
-	}
-}
-
-7.ARRAY LIST
-import java.util.*;
-public class Main
-{
-	public static void main(String[] args) {
-	    Scanner sc =new Scanner(System.in);
-		ArrayList<Integer> a=new ArrayList<Integer>();
-		int n=sc.nextInt();
-		for(int i=0;i<n;i++){
-		    a.add(sc.nextInt());
-		}
 		System.out.println(a);	
 		a.add(1,50);
 		System.out.println(a);
@@ -118,12 +63,121 @@ public class Main
 		System.out.println(a);
 		a.remove(Integer.valueOf(3));
 		System.out.println(a);
-		System.out.print(a.size());
+		System.out.println(a.size());
+		System.out.println(a.contains(4));
+		//a.clear();
+		System.out.println(a.isEmpty());
+		System.out.println(a.indexOf(10));
+		System.out.println(a.lastIndexOf(10));
+
 	}
 }
 
+5.LINKED LIST
+/*1. add()
+Used to add elements to the LinkedList.
+obj.add(10);
+obj.add(20);
+Output
+ 
+[10, 20]
+2. addFirst()
+Adds element at the beginning.
+obj.addFirst(5);
+Output
+[5, 10, 20]
+3. addLast()
+Adds element at the end.
+obj.addLast(30);
+Output
+[5, 10, 20, 30]
+4. get()
+Access a specific index element.
+obj.get(1);
+Output
+10
+5. getFirst()
+Returns the first element.
+obj.getFirst();
+Output
+5
+6. getLast()
+Returns the last element.
+obj.getLast();
+Output
+30
+7. set()
+Used to update/replace an element.
+obj.set(1, 100);
+Output
+[5, 100, 20, 30]
+8. remove()
+Removes element using index.
+obj.remove(2);
+Output
+[5, 100, 30]
+9. removeFirst()
+Removes the first element.
+obj.removeFirst();
+Output
+[100, 30]
+10. removeLast()
+Removes the last element.
+obj.removeLast();
+Output
+[100]
+11. contains()
+Checks whether element exists or not.
+obj.contains(100);
+Output
+true
+12. size()
+Returns total number of elements.
+obj.size();
+Output
+1
+13. clear()
+Removes all elements from the LinkedList.
+obj.clear();
+14. isEmpty()
+Checks whether list is empty.
+obj.isEmpty();*/
 
 
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc =new Scanner(System.in);
+		LinkedList<Integer> l=new LinkedList<Integer>();
+		int n=sc.nextInt();
+		for(int i=0;i<n;i++){
+		    l.add(sc.nextInt());
+		}
+		l.add(0,0);
+		System.out.println("Adding at specific index:"+l);
+        l.addFirst(10);
+    	System.out.println("Adding at first index:"+l);
+        l.addLast(100);
+        System.out.println("Adding at last index:"+l);
+        System.out.println("Getting element at specific index:"+l.get(4));
+        System.out.println("Getting element at fist index:"+l.getFirst());
+        System.out.println("Getting element at last index:"+l.getLast());
+        l.set(0,50);
+        System.out.println("Replacing at specific index:"+l);
+        l.remove(0);
+        System.out.println("Removing at Specific index:"+l);
+        l.removeLast();
+        System.out.println("Remove at last index"+l);
+        l.removeFirst();
+        System.out.println("remove at first index:"+l);
+        System.out.println("Contains:"+l.contains(5));
+        System.out.println("Size:"+l.size());
+        l.clear();
+        System.out.println("Clear:"+l);
+        System.out.println("Checking Empty:"+l.isEmpty());
+	}
+}
 
 
 
