@@ -590,3 +590,1188 @@ public class Main
 	    System.out.println("Is Empty:"+q.isEmpty());
 	}
 }
+
+ARRAYDEQUE
+==================
+
+ArrayDeque is a class in Java.
+It is used to store elements from both ends.
+It allows insertion and deletion at both ends.
+It does not allow null elements.
+It can be used as a Queue and Stack.
+
+IMPORT:
+-------
+import java.util.*;
+
+CREATE ARRAYDEQUE:
+------------------
+ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+
+1. add()
+--------
+Adds an element at the end.
+
+Syntax:
+obj.add(10);
+obj.add(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+2. addFirst()
+-------------
+Adds an element at the beginning.
+
+Syntax:
+obj.addFirst(5);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.addFirst(5);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[5, 10, 20]
+
+
+3. addLast()
+------------
+Adds an element at the end.
+
+Syntax:
+obj.addLast(30);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.addLast(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+4. offer()
+----------
+Adds an element at the end.
+
+Syntax:
+obj.offer(30);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.offer(10);
+        obj.offer(20);
+        obj.offer(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+5. offerFirst()
+---------------
+Adds an element at the beginning.
+
+Syntax:
+obj.offerFirst(5);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.offerFirst(5);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[5, 10, 20]
+
+
+6. offerLast()
+--------------
+Adds an element at the end.
+
+Syntax:
+obj.offerLast(30);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.offerLast(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+7. getFirst()
+-------------
+Returns the first element.
+
+Syntax:
+obj.getFirst();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.getFirst());
+    }
+}
+
+Output:
+10
+
+
+8. getLast()
+------------
+Returns the last element.
+
+Syntax:
+obj.getLast();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.getLast());
+    }
+}
+
+Output:
+30
+
+
+9. peek()
+---------
+Returns the first element without removing it.
+
+Syntax:
+obj.peek();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.peek());
+        System.out.println(obj);
+    }
+}
+
+Output:
+10
+[10, 20, 30]
+
+
+10. peekFirst()
+---------------
+Returns the first element without removing it.
+
+Syntax:
+obj.peekFirst();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.peekFirst());
+    }
+}
+
+Output:
+10
+
+
+11. peekLast()
+--------------
+Returns the last element without removing it.
+
+Syntax:
+obj.peekLast();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.peekLast());
+    }
+}
+
+Output:
+30
+
+
+12. remove()
+------------
+Removes and returns the first element.
+
+Syntax:
+obj.remove();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.remove();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[20, 30]
+
+
+13. removeFirst()
+-----------------
+Removes the first element.
+
+Syntax:
+obj.removeFirst();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.removeFirst();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[20, 30]
+
+
+14. removeLast()
+----------------
+Removes the last element.
+
+Syntax:
+obj.removeLast();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.removeLast();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20]
+
+
+15. poll()
+----------
+Removes and returns the first element.
+Returns null if the deque is empty.
+
+Syntax:
+obj.poll();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.poll());
+        System.out.println(obj);
+    }
+}
+
+Output:
+10
+[20, 30]
+
+
+16. pollFirst()
+---------------
+Removes and returns the first element.
+
+Syntax:
+obj.pollFirst();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.pollFirst());
+        System.out.println(obj);
+    }
+}
+
+Output:
+10
+[20, 30]
+
+
+17. pollLast()
+--------------
+Removes and returns the last element.
+
+Syntax:
+obj.pollLast();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.pollLast());
+        System.out.println(obj);
+    }
+}
+
+Output:
+30
+[10, 20]
+
+
+18. contains()
+--------------
+Checks whether an element exists or not.
+
+Syntax:
+obj.contains(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.contains(20));
+    }
+}
+
+Output:
+true
+
+
+19. size()
+----------
+Returns the total number of elements.
+
+Syntax:
+obj.size();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.size());
+    }
+}
+
+Output:
+3
+
+
+20. clear()
+-----------
+Removes all elements.
+
+Syntax:
+obj.clear();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.clear();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[]
+
+
+21. isEmpty()
+-------------
+Checks whether the deque is empty.
+
+Syntax:
+obj.isEmpty();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        System.out.println(obj.isEmpty());
+    }
+}
+
+Output:
+true
+
+
+22. push()
+----------
+Adds an element at the beginning.
+Used as a Stack operation.
+
+Syntax:
+obj.push(10);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.push(10);
+        obj.push(20);
+        obj.push(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[30, 20, 10]
+
+
+23. pop()
+---------
+Removes and returns the first element.
+Used as a Stack operation.
+
+Syntax:
+obj.pop();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayDeque<Integer> obj = new ArrayDeque<Integer>();
+
+        obj.push(10);
+        obj.push(20);
+        obj.push(30);
+
+        System.out.println(obj.pop());
+        System.out.println(obj);
+    }
+}
+
+Output:
+30
+[20, 10]
+
+
+PRIORITY QUEUE
+1. add()
+--------
+Used to add elements to the PriorityQueue.
+
+Syntax:
+obj.add(10);
+obj.add(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner x = new Scanner(System.in);
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+        int n = x.nextInt();
+
+        for(int i = 0; i < n; i++)
+        {
+            obj.add(x.nextInt());
+        }
+
+        System.out.println(obj);
+    }
+}
+
+Input:
+3
+30 10 20
+
+Output:
+[10, 30, 20]
+
+
+2. offer()
+----------
+Adds an element to the PriorityQueue.
+
+Syntax:
+obj.offer(30);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.offer(10);
+        obj.offer(20);
+        obj.offer(30);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 20, 30]
+
+
+3. peek()
+---------
+Returns the highest-priority element without removing it.
+
+Syntax:
+obj.peek();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.peek());
+    }
+}
+
+Output:
+10
+
+
+4. element()
+------------
+Returns the highest-priority element.
+
+Syntax:
+obj.element();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.element());
+    }
+}
+
+Output:
+10
+
+
+5. poll()
+---------
+Removes and returns the highest-priority element.
+Returns null if the queue is empty.
+
+Syntax:
+obj.poll();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        obj.poll();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[20, 30]
+
+
+6. remove()
+-----------
+Removes the highest-priority element.
+
+Syntax:
+obj.remove();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        obj.remove();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[20, 30]
+
+
+7. contains()
+--------------
+Checks whether an element exists or not.
+
+Syntax:
+obj.contains(20);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.contains(20));
+    }
+}
+
+Output:
+true
+
+
+8. size()
+----------
+Returns the total number of elements.
+
+Syntax:
+obj.size();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        System.out.println(obj.size());
+    }
+}
+
+Output:
+3
+
+
+9. clear()
+-----------
+Removes all elements from the PriorityQueue.
+
+Syntax:
+obj.clear();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.clear();
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[]
+
+
+10. isEmpty()
+-------------
+Checks whether the PriorityQueue is empty.
+
+Syntax:
+obj.isEmpty();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        System.out.println(obj.isEmpty());
+    }
+}
+
+Output:
+true
+
+
+11. remove(Object)
+------------------
+Removes a particular element.
+
+Syntax:
+obj.remove(Integer.valueOf(20));
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        obj.remove(Integer.valueOf(20));
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 30]
+
+
+12. comparator()
+----------------
+Returns the comparator used for ordering.
+Returns null when natural ordering is used.
+
+Syntax:
+obj.comparator();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+
+        System.out.println(obj.comparator());
+    }
+}
+
+Output:
+null
+
+
+13. addAll()
+------------
+Adds all elements from another collection.
+
+Syntax:
+obj.addAll(list);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+        ArrayList<Integer> list = new ArrayList<Integer>();
+
+        list.add(30);
+        list.add(10);
+        list.add(20);
+
+        obj.addAll(list);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 30, 20]
+
+
+14. removeAll()
+---------------
+Removes all matching elements from the queue.
+
+Syntax:
+obj.removeAll(list);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+        ArrayList<Integer> list = new ArrayList<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        list.add(10);
+        list.add(20);
+
+        obj.removeAll(list);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[30]
+
+
+15. retainAll()
+---------------
+Keeps only the elements present in another collection.
+
+Syntax:
+obj.retainAll(list);
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+        ArrayList<Integer> list = new ArrayList<Integer>();
+
+        obj.add(10);
+        obj.add(20);
+        obj.add(30);
+
+        list.add(10);
+        list.add(30);
+
+        obj.retainAll(list);
+
+        System.out.println(obj);
+    }
+}
+
+Output:
+[10, 30]
+
+
+16. iterator()
+--------------
+Used to access elements one by one.
+
+Syntax:
+Iterator<Integer> it = obj.iterator();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        Iterator<Integer> it = obj.iterator();
+
+        while(it.hasNext())
+        {
+            System.out.println(it.next());
+        }
+    }
+}
+
+Output:
+Iteration order is not guaranteed to be sorted.
+
+
+17. toArray()
+-------------
+Converts the PriorityQueue into an array.
+
+Syntax:
+obj.toArray();
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj = new PriorityQueue<Integer>();
+
+        obj.add(30);
+        obj.add(10);
+        obj.add(20);
+
+        Object[] a = obj.toArray();
+
+        System.out.println(Arrays.toString(a));
+    }
+}
+
+Output:
+[10, 30, 20]
+
+
+18. Descending Order
+--------------------
+Creates a PriorityQueue in descending order (Max Heap).
+
+Syntax:
+PriorityQueue<Integer> obj =
+new PriorityQueue<Integer>(Collections.reverseOrder());
+
+Code:
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        PriorityQueue<Integer> obj =
+        new PriorityQueue<Integer>(Collections.reverseOrder());
+
+        obj.add(10);
+        obj.add(30);
+        obj.add(20);
+
+        while(!obj.isEmpty())
+        {
+            System.out.println(obj.poll());
+        }
+    }
+}
+
+Output:
+30
+20
+10
