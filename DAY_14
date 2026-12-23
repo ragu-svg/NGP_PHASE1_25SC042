@@ -83,3 +83,26 @@ public class Main
         System.out.println(m(n));
 	}
 }              
+
+6.POWER OF A NUMBER
+import java.util.*;
+public class Main
+{
+    static boolean power(int n,int p){
+        if(n==1){
+            return true;
+        }
+        else if(n%p!=0 || n<1)
+        return false;
+        return power(n/p,p);
+    }
+	public static void main(String[] args) {
+	    Scanner sc = new Scanner (System.in);
+	    
+	    int n= sc.nextInt();
+	    int p=sc.nextInt();
+	   
+	    System.out.println(power(n,p));
+		
+	}
+}
