@@ -1,0 +1,51 @@
+1. PRINTING N NUMBERS
+import java.util.*;
+public class Main
+{
+    static void display(int n){
+        if(n>0){
+            System.out.print(n+" ");
+            display(n-1);
+        }
+    } 
+	public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n=sc.nextInt();
+        display(n);
+	}
+}
+
+2.SUM OF N NUMBERS RECURSION
+import java.util.*;
+public class Main
+{
+    static int sum(int n){
+        if(n==0){
+            return 0;
+        }
+        return n+sum(n-1);
+    } 
+	public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n=sc.nextInt();
+        int s = sum(n);
+        System.out.println("Sum of n numbers: "+s);
+	}
+}
+
+3.FACTORIAL USING RECURSION
+import java.util.*;
+public class Main
+{
+    static int fact(int n){
+        if(n<=1)
+            return 1;
+        return n*fact(n-1);
+    } 
+	public static void main(String[] args) {
+        Scanner sc = new Scanner (System.in);
+        int n=sc.nextInt();
+        int s = fact(n);
+        System.out.println("Factorial of n : "+s);
+	}
+} 
