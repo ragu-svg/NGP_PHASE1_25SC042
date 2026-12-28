@@ -498,3 +498,54 @@ public class Main
 		m.occ(x);
 	}
 }
+
+10.CIRCULAR LINKED LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main
+{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head = n;
+            tail = n;
+            tail.next=head;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+            tail.next=head;
+        }
+    }
+    void display(){
+        if(head == null){
+            System.out.println("empty");
+            return;
+        }
+        else{
+            Node tail =head;
+            do{
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }while(tail!=head);
+        }
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int d=sc.nextInt();
+		Main m = new Main();
+		while(d!= -1){
+		    m.insert(d);
+		    d=sc.nextInt();
+		}
+		m.display();
+	}
+}
