@@ -1,0 +1,99 @@
+1.LINKED LIST
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main
+{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display(){
+        if(head == null){
+            System.out.println("empty");
+            return;
+        }
+        else{
+            Node tail =head;
+            while(tail!=null){
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int d=sc.nextInt();
+		Main m = new Main();
+		while(d!= -1){
+		    m.insert(d);
+		    d=sc.nextInt();
+		}
+		m.display();
+	}
+}
+
+2,SUM OF NODES
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main
+{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void sum(){
+        int sum=0;
+        if(head == null){
+            System.out.println("empty");
+            return;
+        }
+        else{
+            Node tail =head;
+            while(tail!=null){
+               sum=sum+tail.data;
+                tail=tail.next;
+            }
+            System.out.println(sum);
+        }
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int d=sc.nextInt();
+		Main m = new Main();
+		while(d!= -1){
+		    m.insert(d);
+		    d=sc.nextInt();
+		}
+		m.sum();
+	}
+}
