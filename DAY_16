@@ -47,7 +47,7 @@ public class Main
 	}
 }
 
-2,SUM OF NODES
+2.SUM OF NODES
 import java.util.*;
 class Node{
     int data;
@@ -95,5 +95,60 @@ public class Main
 		    d=sc.nextInt();
 		}
 		m.sum();
+	}
+}
+
+3.ODD & EVEN COUNT 
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+public class Main
+{
+    Node head,tail;
+    void insert(int d){
+        Node n = new Node(d);
+        if(head==null){
+            head = n;
+            tail = n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void odd(){
+        int c=0,e=0;
+        if(head == null){
+            System.out.println("empty");
+            return;
+        }
+        else{
+            Node tail =head;
+            while(tail!=null){
+                if(tail.data % 2 != 0)
+                c++;
+                else
+                e++;
+                tail=tail.next;
+            }
+            System.out.println(c);
+            System.out.println(e);
+        }
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int d=sc.nextInt();
+		Main m = new Main();
+		while(d!= -1){
+		    m.insert(d);
+		    d=sc.nextInt();
+		}
+		m.odd();
 	}
 }
