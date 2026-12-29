@@ -273,3 +273,86 @@ public class Main
 		m.display();
 	}
 }
+
+5.INSERTION IN DOUBLY LINKED LIST
+import java.util.*;
+class node{
+    int data;
+    node next,prev;
+    node(int data){
+        this.data=data;
+        this.next=null;
+        this.prev=null;
+    }
+}
+public class Main
+{
+    node head,tail;
+    void insert(int data){
+        node n=new node(data);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+            tail.next=head;
+        }
+    }
+    void display(){
+        if(head == null){
+            System.out.println("EMPTY");
+        }
+        else{
+            node temp=head;
+            do{
+                System.out.print(temp.data+" ");
+                temp=temp.next;
+            }while(temp!=head);
+        }
+    }
+    void iap(int d,int pos){
+        node n = new node(d);
+        if(pos==1){
+            n.next=head;
+            head.prev=n;
+            n.prev=tail;
+            tail.next=n;
+            head=n;
+            return;
+        }
+        node temp=head;
+        for(int i=1;i<pos-1;i++){
+            temp=temp.next;
+            if(temp==null){
+                System.out.println("INVALID");
+                return;
+            }
+        }
+        if(temp.next==head){
+            temp.next=n;
+            n.prev=temp;
+            tail=n;
+            n.next=head;
+            head.prev=n;
+            return;
+        }
+        n.prev=temp;
+        n.next=temp.next;
+        n.next.prev=n;
+        temp.next=n;
+    }
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		Main m = new Main();
+		int d=sc.nextInt();
+		while(d!=-1){
+		    m.insert(d);
+		    d=sc.nextInt();
+		}
+		m.iap(3,1);
+		m.display();
+	}
+}
