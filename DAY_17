@@ -356,3 +356,73 @@ public class Main
 		m.display();
 	}
 }
+
+6.DELETION SINGLY LINKED LIST
+import java.util.*;
+class node{
+    int data;
+    node next;
+    node(int data){
+        this.data=data;
+        this.next=null;
+    }
+}
+public class Main
+{
+    node head,tail;
+    void insert(int data){
+        node n = new node(data);
+        if(head == null){
+            head=n;
+            tail=n;
+        }
+        else{
+           tail.next=n;
+           tail=n;
+        }
+    }
+    void display(){
+        if(head ==null){
+            System.out.println("INVALID");
+            return;
+        }
+        node temp=head;
+        while(temp!=null){
+            System.out.print(temp.data+" ");
+            temp=temp.next;
+        }
+    }
+    void delete(int pos){
+        if(head == null){
+            System.out.println("INVALID");
+            return;
+        }
+        if(pos==1){
+           node temp = head;
+            head = head.next;
+            temp=null;
+            return;
+        }
+        node temp=head;
+        for(int i=1;i<pos-1;i++){
+            temp=temp.next;
+            if(temp==null){
+                System.out.println("INVALID");
+                return;
+            }
+        }
+        temp.next=temp.next.next;
+    }
+public static void main(String[] args) {
+Scanner sc=new Scanner(System.in);
+Main m = new Main();
+int d=sc.nextInt();
+while(d!=-1){
+   m.insert(d);
+   d=sc.nextInt();
+}
+int pos=sc.nextInt();
+m.delete(pos);
+m.display();
+}
+}
