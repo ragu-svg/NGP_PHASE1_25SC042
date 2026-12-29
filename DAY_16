@@ -9,7 +9,7 @@ class Node{
     }
 }
 public class Main
-{
+{ 
     Node head,tail;
     void insert(int d){
         Node n = new Node(d);
