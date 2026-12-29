@@ -12,7 +12,7 @@ public class Main
 { 
     Node head,tail;
     void insert(int d){
-        Node n = new Node(d);
+        Node n = new Node(d); 
         if(head==null){
             head = n;
             tail = n;
