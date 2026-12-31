@@ -3,7 +3,7 @@ class Stack{
     int n;
     int arr[];
     int top;
-    Stack(int size){
+    Stack(int size){ 
         this.n = size;
         arr = new int[size];
         this.top = -1;
